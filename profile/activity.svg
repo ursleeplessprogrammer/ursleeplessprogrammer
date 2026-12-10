@@ -207,16 +207,6 @@
   
       <rect
         x="58"
-        y="132"
-        width="12"
-        height="12"
-        rx="2.5"
-        fill="#e6e8eb">
-        <title>0 contributions on 2025-12-09</title>
-      </rect>
-    
-      <rect
-        x="58"
         y="149"
         width="12"
         height="12"
@@ -3865,6 +3855,16 @@
         <title>0 contributions on 2026-12-09</title>
       </rect>
     
+      <rect
+        x="942"
+        y="166"
+        width="12"
+        height="12"
+        rx="2.5"
+        fill="#e6e8eb">
+        <title>0 contributions on 2026-12-10</title>
+      </rect>
+    
   
   <rect
     x="58"
@@ -3914,7 +3914,7 @@
       fill="#a1a1aa"
       font-size="10"
       font-weight="400">
-      Dec 9, 2025 → Dec 9, 2026
+      Dec 10, 2025 → Dec 10, 2026
     </text>
   
 
