@@ -77,14 +77,6 @@
           y="99"
           fill="#a1a1aa"
           font-size="12">
-          Dec
-        </text>
-      
-        <text
-          x="75"
-          y="99"
-          fill="#a1a1aa"
-          font-size="12">
           Jan
         </text>
       
@@ -205,16 +197,6 @@
     </text>
   
   
-      <rect
-        x="58"
-        y="149"
-        width="12"
-        height="12"
-        rx="2.5"
-        fill="#e6e8eb">
-        <title>0 contributions on 2025-12-31</title>
-      </rect>
-    
       <rect
         x="58"
         y="166"
@@ -3865,6 +3847,16 @@
         <title>0 contributions on 2026-12-31</title>
       </rect>
     
+      <rect
+        x="942"
+        y="183"
+        width="12"
+        height="12"
+        rx="2.5"
+        fill="#e6e8eb">
+        <title>0 contributions on 2027-01-01</title>
+      </rect>
+    
   
   <rect
     x="58"
@@ -3914,7 +3906,7 @@
       fill="#a1a1aa"
       font-size="10"
       font-weight="400">
-      Dec 31, 2025 → Dec 31, 2026
+      Jan 1, 2026 → Jan 1, 2027
     </text>
   
 
