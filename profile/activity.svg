@@ -199,16 +199,6 @@
   
       <rect
         x="58"
-        y="166"
-        width="12"
-        height="12"
-        rx="2.5"
-        fill="#e6e8eb">
-        <title>0 contributions on 2026-01-01</title>
-      </rect>
-    
-      <rect
-        x="58"
         y="183"
         width="12"
         height="12"
@@ -3857,6 +3847,16 @@
         <title>0 contributions on 2027-01-01</title>
       </rect>
     
+      <rect
+        x="942"
+        y="200"
+        width="12"
+        height="12"
+        rx="2.5"
+        fill="#e6e8eb">
+        <title>0 contributions on 2027-01-02</title>
+      </rect>
+    
   
   <rect
     x="58"
@@ -3906,7 +3906,7 @@
       fill="#a1a1aa"
       font-size="10"
       font-weight="400">
-      Jan 1, 2026 → Jan 1, 2027
+      Jan 2, 2026 → Jan 2, 2027
     </text>
   
 
